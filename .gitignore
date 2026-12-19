@@ -1,0 +1,6 @@
+# build output and personal files
+PadRelay.exe
+PadRelay-new.exe
+padrelay.ini
+padrelay.log
+dist/
